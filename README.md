@@ -73,6 +73,21 @@ Scarica l'ultima release pubblicata direttamente dalla pagina [Latest Release (`
 
 ---
 
+## Sincronizzazione Cloud Personale (PC ↔ Android con Supabase gratuito)
+
+MTGManager funziona **100% offline** anche senza alcun account. Se però vuoi sincronizzare automaticamente la tua collezione, i mazzi e le impostazioni tra **PC Windows** e **Android**, puoi collegare in 3 minuti un **tuo progetto gratuito su Supabase** (tutti i tuoi dati restano privati sotto il tuo controllo):
+
+1. **Crea un progetto gratuito** su [supabase.com](https://supabase.com/) (*New Project*).
+2. **Inizializza le tabelle**: nel menu a sinistra di Supabase apri **SQL Editor → New query**, incolla tutto il contenuto del file [**`supabase_setup.sql`**](https://github.com/daniele96v/MTGManager-releases/blob/main/supabase_setup.sql) e clicca **Run**.
+3. *(Consigliato per uso personale)* In **Authentication → Providers → Email** puoi disattivare *"Confirm email"* se vuoi accedere subito senza attendere l'email di conferma.
+4. **Copia URL e Chiave Pubblica**: vai su **Project Settings → API** (o *API Keys*) e copia:
+   - **Project URL** (es. `https://xxxxxxxx.supabase.co`)
+   - **Publishable Key** (es. `sb_publishable_...`, oppure la chiave pubblica `anon`)
+5. **Collega i tuoi dispositivi**: apri **MTGManager → Impostazioni → Account & Sincronizzazione Cloud** sia su **Windows** che su **Android**, incolla **Project URL** e **Publishable Key** e clicca **Salva configurazione server**.
+6. **Crea l'account e sincronizza**: su uno dei due dispositivi seleziona **Nuovo account**, inserisci la tua email e una password (lascia pure vuoto *Codice invito*) e registrati; sull'altro dispositivo fai **Accedi** con le stesse credenziali. Se entrambi i dispositivi hanno già dati locali, l'app ti chiederà se unirli (**Unisci locale + cloud**) o mantenere solo quelli cloud.
+
+---
+
 ## Fonti Dati & Note Legali
 
 - Dati carte, legalità, immagini e simbologia: [Scryfall](https://scryfall.com/)
