@@ -57,7 +57,7 @@ Download the latest published release directly from the [Latest Release (`latest
 - **4 theme modes**: *Dark*, *OLED Black*, *Light* and *System*.
 - **11 selectable accent colors**: *Native Blue*, *Amber*, *Gold*, *Sage Green*, *Turquoise*, *Indigo*, *Lavender*, *Coral*, *Magenta*, *Red* and *Orange* (synced across devices).
 
-> The app interface is currently in Italian.
+- **Bilingual UI (English & Italian)**: automatically follows your system language on first launch (`English` or `Italiano`), with a live switcher anytime under **Settings → Appearance & Language**.
 
 ---
 
@@ -86,8 +86,8 @@ MTGManager works **100% offline** even without any account. If you want to autom
 4. **Copy URL and Public Key**: go to **Project Settings → API** (or *API Keys*) and copy:
    - **Project URL** (e.g. `https://xxxxxxxx.supabase.co`)
    - **Publishable Key** (e.g. `sb_publishable_...`, or the public `anon` key)
-5. **Connect your devices**: open **MTGManager → Impostazioni (Settings) → Account & Sincronizzazione Cloud** on both **Windows** and **Android**, paste the **Project URL** and **Publishable Key** and click **Salva configurazione server** (Save server configuration).
-6. **Create the account and sync**: on one of the two devices select **Nuovo account** (New account), enter your email and a password (you can leave *Codice invito* / Invite code empty) and sign up; on the other device choose **Accedi** (Sign in) with the same credentials. If both devices already have local data, the app will ask whether to merge them (**Unisci locale + cloud**) or keep only the cloud data.
+5. **Connect your devices**: open **MTGManager → Settings → Account & Cloud Sync** on both **Windows** and **Android**, paste the **Project URL** and **Publishable Key** and click **Save server configuration**.
+6. **Create the account and sync**: on one of the two devices select **New account**, enter your email and a password (you can leave *Invite code* empty) and sign up; on the other device choose **Sign in** with the same credentials. If both devices already have local data, the app will ask whether to merge them (**Merge local + cloud**) or keep only the cloud data.
 
 ---
 
