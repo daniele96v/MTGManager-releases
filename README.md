@@ -1,98 +1,101 @@
 # MTGManager
 
-**MTGManager** è un'applicazione multipiattaforma per **Android** e **Windows PC** progettata per gestire la tua collezione di *Magic: The Gathering*, i raccoglitori, i mazzi (con analisi avanzate dedicate a **Commander / EDH**), i prezzi multi-negozio e la sincronizzazione automatica tra dispositivi con architettura **Offline-First**.
+**MTGManager** is a cross-platform app for **Android** and **Windows PC** designed to manage your *Magic: The Gathering* collection, binders, decks (with advanced analysis dedicated to **Commander / EDH**), multi-store prices and automatic sync between devices with an **Offline-First** architecture.
 
 ---
 
-## Download Ultima Versione
+## Download the Latest Version
 
-Scarica l'ultima release pubblicata direttamente dalla pagina [Latest Release (`latest-android`)](https://github.com/daniele96v/MTGManager-releases/releases/tag/latest-android):
+Download the latest published release directly from the [Latest Release (`latest-android`)](https://github.com/daniele96v/MTGManager-releases/releases/tag/latest-android) page:
 
-| Piattaforma | File | Link Diretto |
+| Platform | File | Direct Link |
 | :--- | :--- | :--- |
-| **Android** (Smartphone & Tablet) | `MTGManager-release.apk` | [Scarica APK Android](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-release.apk) |
-| **Windows PC** (x64) | `MTGManager-Windows-x64.msi` | [Scarica Installer Windows (.msi)](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-Windows-x64.msi) |
+| **Android** (Smartphone & Tablet) | `MTGManager-release.apk` | [Download Android APK](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-release.apk) |
+| **Windows PC** (x64) | `MTGManager-Windows-x64.msi` | [Download Windows Installer (.msi)](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-Windows-x64.msi) |
 
 ---
 
-## Funzionalità Principali
+## Main Features
 
-### Catalogo Carte Offline & Ricerca Avanzata
-- **Database locale SQLite Offline-First**: consulta decine di migliaia di carte, testi Oracle, legalità e prezzi anche senza connessione internet.
-- **Filtri rapidi e avanzati**: ricerca istantanea per nome, testo Oracle, colori e identità colore (con simboli MTG vettoriali interattivi), tipo, costo di mana (CMC), rarità, espansione, formato legale e fascia di prezzo.
-- **Carte speciali & ristampe**: supporto completo per carte bifronte (DFC / Transform / Modal DFC con flip 3D), Split, Adventure, Meld, Token, zoom HD a schermo intero e cambio edizione/artwork in sovrimpressione.
-- **Navigazione per espansione**: clicca sul set di qualsiasi carta per esplorare subito l'intera espansione.
+### Offline Card Catalog & Advanced Search
+- **Offline-First local SQLite database**: browse tens of thousands of cards, Oracle texts, legalities and prices even without an internet connection.
+- **Quick and advanced filters**: instant search by name, Oracle text, colors and color identity (with interactive vector MTG symbols), type, mana value (CMC), rarity, set, legal format and price range.
+- **Special cards & reprints**: full support for double-faced cards (DFC / Transform / Modal DFC with 3D flip), Split, Adventure, Meld, Tokens, full-screen HD zoom and edition/artwork switching in an overlay.
+- **Browse by set**: tap the set of any card to instantly explore the whole expansion.
 
-### Collezione, Raccoglitori & Andamento Valore
-- **Organizzazione flessibile**: gestisci **Raccoglitori** (*Collezione Principale*, *Scambi*, raccoglitori personalizzati), **Mazzi in Collezione** e **Liste / Wishlist** (escluse dal valore totale).
-- **Dettagli per copia**: finitura (*Normal*, *Foil*, *Etched*), condizioni Cardmarket (*MT* → *PO*), lingua, note, flag **Proxy** (valutato €0,00 nel portfolio) e spostamento rapido tra raccoglitori.
-- **Grafico Storico del Valore**: traccia automaticamente l'andamento del portfolio nel tempo (totale o singolo raccoglitore/mazzo) con minimo, massimo e variazione.
-- **Ordinamento e raggruppamento personalizzabili**: 9 criteri di ordinamento (Data aggiunta, Nome, Prezzo, CMC, Colore WUBRG, Tipo, Rarità, Espansione & Numero, Quantità), direzione crescente/decrescente e raggruppamento multiplo.
+### Collection, Binders & Value Tracking
+- **Flexible organization**: manage **Binders** (*Main Collection*, *Trades*, custom binders), **Decks in Collection** and **Lists / Wishlists** (excluded from the total value).
+- **Per-copy details**: finish (*Normal*, *Foil*, *Etched*), Cardmarket conditions (*MT* → *PO*), language, notes, **Proxy** flag (valued at €0.00 in the portfolio) and quick moves between binders.
+- **Value History Chart**: automatically tracks your portfolio value over time (total or per binder/deck) with minimum, maximum and change.
+- **Customizable sorting and grouping**: 9 sorting criteria (Date added, Name, Price, CMC, WUBRG Color, Type, Rarity, Set & Number, Quantity), ascending/descending direction and multiple grouping.
 
-### Deck Builder & Suite Completa Commander / EDH
-- **Vista Mazzi moderna**: griglia a 2 colonne full-art su Android (con toggle Griglia/Lista, barra di ricerca mazzi e azioni rapide su pressione prolungata / menu `⋮`) e layout Master-Detail su PC (con menu contestuale su click destro).
-- **Mazzi in Collezione**: monta un mazzo fisico spostando automaticamente le carte dai tuoi raccoglitori, rileva differenze (*Riconcilia*) e smonta il mazzo con 1 tap riportando ogni carta al proprio raccoglitore d'origine.
-- **Validazione regole in tempo reale**: controllo formato (*Commander*, *Standard*, *Pioneer*, *Modern*, *Legacy*, *Vintage*, *Pauper*, *Brawl*, *Casual*), singleton/4x, identità colore e **alert automatici di cambio legalità**.
-- **Report Avanzato & Rule 0**:
-  - **Commander Bracket (1–5)** aggiornato alle definizioni WotC con rilevamento automatico di *Game Changers*, *Mass Land Denial*, *Extra Turns* e *Tutori*.
-  - **Power Level (1.0 – 10.0)** e **Grafico Radar a 6 Assi** (*Manabase*, *Velocità*, *Consistenza*, *Interazione*, *Sinergia*, *Chiusura*).
-  - **Salt Score, 11 Salt Families & 22 Salt Personalities** con *Loudest Card* e **Scheda Rule 0** copiabile con 1 clic.
-  - **Analisi Matematica Manabase (Ipergeometrica)**: voti `0–100`, probabilità di Land Drop `T1–T6` e lista carte a rischio *Color Screw*.
-- **Combo & Suggerimenti Live**:
-  - Scheda **Combo** integrata con **Commander Spellbook** (combo complete e quasi complete con istruzioni passo-passo).
-  - Scheda **EDHREC** con *Top Cards* e *High Synergy* per il tuo Comandante (filtrabili per *Solo carte possedute* e *Nascondi già nel mazzo*).
-- **Statistiche & Simulatore Mano**: curva di mana, distribuzione colori vs fonti, ruoli funzionali confrontati con le medie EDHREC e simulatore mano iniziale con Mulligan.
+### Deck Builder & Complete Commander / EDH Suite
+- **Modern Decks view**: 2-column full-art grid on Android (with Grid/List toggle, deck search bar and quick actions on long-press / `⋮` menu) and Master-Detail layout on PC (with right-click context menu).
+- **EDHREC-style quick-jump sidebar**: jump instantly to Creatures, Instants, Sorceries, Lands… inside any deck.
+- **Decks in Collection**: assemble a physical deck by automatically moving cards out of your binders, detect differences (*Reconcile*) and disassemble the deck with 1 tap, returning every card to its original binder.
+- **Real-time rule validation**: format checks (*Commander*, *Standard*, *Pioneer*, *Modern*, *Legacy*, *Vintage*, *Pauper*, *Brawl*, *Casual*), singleton/4x, color identity and **automatic legality change alerts**.
+- **Advanced Report & Rule 0**:
+  - **Commander Bracket (1–5)** updated to the WotC definitions with automatic detection of *Game Changers*, *Mass Land Denial*, *Extra Turns* and *Tutors*.
+  - **Power Level (1.0 – 10.0)** and **6-Axis Radar Chart** (*Manabase*, *Speed*, *Consistency*, *Interaction*, *Synergy*, *Closing*).
+  - **Salt Score, 11 Salt Families & 22 Salt Personalities** with *Loudest Card* and a **Rule 0 sheet** you can copy with 1 click.
+  - **Mathematical Manabase Analysis (Hypergeometric)**: `0–100` scores, Land Drop probabilities `T1–T6` and a list of cards at risk of *Color Screw*.
+- **Combos & Live Suggestions**:
+  - Integrated **Combo** tab powered by **Commander Spellbook** (complete and near-complete combos with step-by-step instructions).
+  - **EDHREC** tab with *Top Cards* and *High Synergy* for your Commander (filterable by *Owned cards only* and *Hide cards already in deck*).
+- **Statistics & Hand Simulator**: mana curve, color distribution vs sources, functional roles compared with EDHREC averages and an opening hand simulator with Mulligan.
 
-### Scanner Fotocamera Android (OCR Offline)
-- Scansione continua delle carte tramite fotocamera (CameraX + ML Kit) con riconoscimento offline sul catalogo locale.
-- Coda di sessione persistente con revisione manuale, modifica massiva (*Foil/Normal*, *Main/Sideboard*), *Blocca Set* per l'apertura di bustine, indicatore copie già possedute, zoom/fuoco manuale e selettore lenti.
+### Android Camera Scanner (Offline OCR)
+- Continuous card scanning via camera (CameraX + ML Kit) with offline recognition against the local catalog.
+- Persistent session queue with manual review, bulk editing (*Foil/Normal*, *Main/Sideboard*), *Lock Set* for opening boosters, already-owned copies indicator, manual zoom/focus and lens selector.
 
-### Prezzi Multi-Negozio, Import/Export & Sync Cloud
-- **Listini supportati**: **Cardmarket** (EUR), **TCGplayer** (USD), **Card Kingdom** (USD) e **Cardhoarder** (TIX) con conversione valuta EUR/USD.
-- **Importazione & Esportazione**: importazione da file `.txt`/`.csv` (anche tramite **Drag & Drop** su PC) e da **URL pubblici Moxfield / Archidekt**; esportazione TXT e **Backup Locale JSON** completo.
-- **Sincronizzazione Cloud PC ↔ Android**: sincronizzazione automatica e sicura del proprio account tra computer e smartphone.
+### Multi-Store Prices, Import/Export & Cloud Sync
+- **Supported price lists**: **Cardmarket** (EUR), **TCGplayer** (USD), **Card Kingdom** (USD) and **Cardhoarder** (TIX) with EUR/USD currency conversion.
+- **Import & Export**: import from `.txt`/`.csv` files (also via **Drag & Drop** on PC) and from **public Moxfield / Archidekt URLs**; TXT export and full **Local JSON Backup**.
+- **PC ↔ Android Cloud Sync**: automatic and secure sync of your account between computer and smartphone.
 
-### Personalizzazione & Interfaccia
-- **4 modalità tema**: *Scuro*, *Nero OLED*, *Chiaro* e *Sistema*.
-- **11 colori di accento selezionabili**: *Blu Nativo*, *Ambra*, *Oro*, *Verde Salvia*, *Turchese*, *Indaco*, *Lavanda*, *Corallo*, *Magenta*, *Rosso* e *Arancio* (sincronizzati tra dispositivi).
+### Customization & Interface
+- **4 theme modes**: *Dark*, *OLED Black*, *Light* and *System*.
+- **11 selectable accent colors**: *Native Blue*, *Amber*, *Gold*, *Sage Green*, *Turquoise*, *Indigo*, *Lavender*, *Coral*, *Magenta*, *Red* and *Orange* (synced across devices).
+
+> The app interface is currently in Italian.
 
 ---
 
-## Installazione & Aggiornamenti
+## Installation & Updates
 
 ### Android
-1. Apri il link [Scarica APK Android](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-release.apk) dal browser del telefono.
-2. Apri il file `.apk` scaricato e, se richiesto, consenti l'installazione da app sconosciute.
-3. **Aggiornamenti automatici**: all'avvio l'app verifica automaticamente se è disponibile una nuova versione e propone il download e l'installazione direttamente dall'app.
-4. **Primo avvio**: vai in **Catalogo** (o **Impostazioni**) e scarica il catalogo carte + prezzi offline per abilitare ricerca istantanea, scanner e immagini.
+1. Open the [Download Android APK](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-release.apk) link from your phone's browser.
+2. Open the downloaded `.apk` file and, if asked, allow installation from unknown sources.
+3. **Automatic updates**: on startup the app automatically checks whether a new version is available and offers to download and install it directly from the app.
+4. **First launch**: go to **Catalog** (or **Settings**) and download the offline card catalog + prices to enable instant search, the scanner and images.
 
 ### Windows PC
-1. Scarica [MTGManager-Windows-x64.msi](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-Windows-x64.msi).
-2. Avvia l'installer `.msi` (crea automaticamente il collegamento nel Menu Start e sul Desktop).
-3. Per aggiornare a una nuova versione è sufficiente installare il nuovo `.msi` sopra quello precedente (i database locali restano preservati).
+1. Download [MTGManager-Windows-x64.msi](https://github.com/daniele96v/MTGManager-releases/releases/download/latest-android/MTGManager-Windows-x64.msi).
+2. Run the `.msi` installer (it automatically creates Start Menu and Desktop shortcuts).
+3. To update to a new version, simply install the new `.msi` over the previous one (local databases are preserved).
 
 ---
 
-## Sincronizzazione Cloud Personale (PC ↔ Android con Supabase gratuito)
+## Personal Cloud Sync (PC ↔ Android with free Supabase)
 
-MTGManager funziona **100% offline** anche senza alcun account. Se però vuoi sincronizzare automaticamente la tua collezione, i mazzi e le impostazioni tra **PC Windows** e **Android**, puoi collegare in 3 minuti un **tuo progetto gratuito su Supabase** (tutti i tuoi dati restano privati sotto il tuo controllo):
+MTGManager works **100% offline** even without any account. If you want to automatically sync your collection, decks and settings between **Windows PC** and **Android**, you can connect **your own free Supabase project** in 3 minutes (all your data stays private and under your control):
 
-1. **Crea un progetto gratuito** su [supabase.com](https://supabase.com/) (*New Project*).
-2. **Inizializza le tabelle**: nel menu a sinistra di Supabase apri **SQL Editor → New query**, incolla tutto il contenuto del file [**`supabase_setup.sql`**](https://github.com/daniele96v/MTGManager-releases/blob/main/supabase_setup.sql) e clicca **Run**.
-3. *(Consigliato per uso personale)* In **Authentication → Providers → Email** puoi disattivare *"Confirm email"* se vuoi accedere subito senza attendere l'email di conferma.
-4. **Copia URL e Chiave Pubblica**: vai su **Project Settings → API** (o *API Keys*) e copia:
-   - **Project URL** (es. `https://xxxxxxxx.supabase.co`)
-   - **Publishable Key** (es. `sb_publishable_...`, oppure la chiave pubblica `anon`)
-5. **Collega i tuoi dispositivi**: apri **MTGManager → Impostazioni → Account & Sincronizzazione Cloud** sia su **Windows** che su **Android**, incolla **Project URL** e **Publishable Key** e clicca **Salva configurazione server**.
-6. **Crea l'account e sincronizza**: su uno dei due dispositivi seleziona **Nuovo account**, inserisci la tua email e una password (lascia pure vuoto *Codice invito*) e registrati; sull'altro dispositivo fai **Accedi** con le stesse credenziali. Se entrambi i dispositivi hanno già dati locali, l'app ti chiederà se unirli (**Unisci locale + cloud**) o mantenere solo quelli cloud.
+1. **Create a free project** on [supabase.com](https://supabase.com/) (*New Project*).
+2. **Initialize the tables**: in the Supabase left menu open **SQL Editor → New query**, paste the entire content of the [**`supabase_setup.sql`**](https://github.com/daniele96v/MTGManager-releases/blob/main/supabase_setup.sql) file and click **Run**.
+3. *(Recommended for personal use)* In **Authentication → Providers → Email** you can disable *"Confirm email"* if you want to sign in immediately without waiting for the confirmation email.
+4. **Copy URL and Public Key**: go to **Project Settings → API** (or *API Keys*) and copy:
+   - **Project URL** (e.g. `https://xxxxxxxx.supabase.co`)
+   - **Publishable Key** (e.g. `sb_publishable_...`, or the public `anon` key)
+5. **Connect your devices**: open **MTGManager → Impostazioni (Settings) → Account & Sincronizzazione Cloud** on both **Windows** and **Android**, paste the **Project URL** and **Publishable Key** and click **Salva configurazione server** (Save server configuration).
+6. **Create the account and sync**: on one of the two devices select **Nuovo account** (New account), enter your email and a password (you can leave *Codice invito* / Invite code empty) and sign up; on the other device choose **Accedi** (Sign in) with the same credentials. If both devices already have local data, the app will ask whether to merge them (**Unisci locale + cloud**) or keep only the cloud data.
 
 ---
 
-## Fonti Dati & Note Legali
+## Data Sources & Legal Notes
 
-- Dati carte, legalità, immagini e simbologia: [Scryfall](https://scryfall.com/)
-- Listini prezzi multi-negozio: [MTGJSON](https://mtgjson.com/) & Scryfall
-- Analisi Combo & Bracket: [Commander Spellbook](https://commanderspellbook.com/)
-- Raccomandazioni e benchmark Commander: [EDHREC](https://edhrec.com/)
+- Card data, legalities, images and symbology: [Scryfall](https://scryfall.com/)
+- Multi-store price lists: [MTGJSON](https://mtgjson.com/) & Scryfall
+- Combo & Bracket analysis: [Commander Spellbook](https://commanderspellbook.com/)
+- Commander recommendations and benchmarks: [EDHREC](https://edhrec.com/)
 
-*MTGManager è un progetto fan-made non ufficiale conforme alla Fan Content Policy di Wizards of the Coast. Magic: The Gathering e i relativi marchi, immagini e simboli appartengono a Wizards of the Coast LLC.*
+*MTGManager is unofficial Fan Content permitted under the Wizards of the Coast Fan Content Policy. Magic: The Gathering and its related trademarks, images and symbols are property of Wizards of the Coast LLC.*
